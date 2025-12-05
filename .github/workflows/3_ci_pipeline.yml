@@ -1,0 +1,9 @@
+# ... предыдущие шаги ...
+
+    # НОВЫЙ ШАГ: Проверка синтаксиса YAML файлов
+    - name: Lint YAML files
+      # Мы используем готовый Action из магазина GitHub
+      uses: ibiqlik/action-yamllint@v3
+      with:
+        # Указываем, какие файлы проверять (все .yml и .yaml)
+        file_extensions: 'yml,yaml'
